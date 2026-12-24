@@ -1,6 +1,6 @@
 dependencies:
 - name: karpenter
   repository: oci://public.ecr.aws/karpenter
-  version: v0.27.0
-digest: sha256:57fcfdcf6e2322f1047e09c9ab957190213d5dea5a5ee430f36abe9b9bea140a
-generated: "2023-07-04T18:50:09.818559474Z"
+  version: 1.16.0
+digest: sha256:7961395fe39cf527ead199b2eadd41e8dd5ccac3c7642ef39c6f299727117df9
+generated: "2026-12-24T21:19:56.106141195Z"
